@@ -34,6 +34,7 @@ LightVLN uses the instruction and observation history to pool 256 visual tokens 
 
 `pre-fix-20261002` preserves the implementation before subsequent fixes. It includes the model, data loaders, training and evaluation entry points, and AirVLN and OpenFly configurations. `aerial_openvla` is the original package name. Weights, datasets, trajectories, caches, logs, videos and third-party sources are external.
 
+- [Snapshot validation](docs/VALIDATION.md)
 - [Training and evaluation notes](docs/TRAINING.md)
 - [Third-party dependencies](docs/THIRD_PARTY.md)
 - [Provenance and stage configs](docs/PROVENANCE.md)

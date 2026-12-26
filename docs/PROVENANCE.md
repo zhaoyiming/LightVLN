@@ -1,18 +1,16 @@
-# 来源与版本
+**English** · [简体中文](PROVENANCE_zh.md)
 
-整理日期：2026-10-02；模型/训练/评估源码来自 2026-09-09 至 2026-09-12 留存的实验快照，而非整理当天服务器 HEAD。整理时 HPC3 SSH 拒绝连接，使用已有本地证据。
+# Snapshot provenance
 
-核心 `src/aerial_openvla` 来自 AirVLN 实验 611352 的冻结评估源码。AirVLN cache 入口来自该训练链参考源码。OpenFly 支持入口来自 2026-09-09 训练快照。`source_manifest.json` 记录每个归档 Python 文件的来源标签、大小与 SHA-256；它用于完整性核对，并非数字签名。
+The snapshot was assembled on 2 October 2026 from files saved on 9–12 September. The core in `src/aerial_openvla` comes from the frozen AirVLN evaluation for run 611352. Cache generation comes from the associated training sources. OpenFly support scripts come from the 9 September training snapshot. The [manifest](source_manifest.json) lists origins, byte counts and SHA-256 values for each archived Python file.
 
-模型和评估算法源码逐字节保留。新增内容仅包括包装工具、项目元数据与文档；YAML 中机器绝对路径改为外部路径占位符。OpenFly Stage2 同时还原 607858 启动器实际覆盖的 HRIS 开关、4 epochs、4-epoch scheduler horizon、无 max_train_steps。未带入硬编码 sbatch 自动链。
+Model and evaluation sources retain their original bytes. The snapshot adds wrappers, metadata and documentation. YAML uses placeholders for machine paths. The OpenFly Stage 2 template restores run 607858's HRIS setting, four epochs and matching scheduler horizon, with no `max_train_steps` limit. Cluster scheduling scripts are external.
 
-| 训练链 | Base | Stage1 | Stage2 |
-|---|---|---|---|
-| AirVLN 611352 | 3 epochs，LR horizon 5；E3 step 13563 | 最多 1 epoch，历史实际停止于 1020，选 step 500 | 4 epochs；每 epoch 4521 updates；E3 step 13563 |
-| OpenFly 607858 | 3 epochs；E3 step 18849 | 1 epoch 6283 updates，历史选 step 6000 | 4 epochs；每 epoch 6283 updates；E3 step 18849 |
+| Run | Base | Stage 1 | Stage 2 |
+| --- | --- | --- | --- |
+| AirVLN 611352 | 3 epochs, 5-epoch LR horizon, step 13563 | Planned 1 epoch, stopped at 1020, selected 500 | 4 epochs × 4521 updates, E3 at 13563 |
+| OpenFly 607858 | 3 epochs, step 18849 | 6283 updates, selected 6000 | 4 epochs × 6283 updates, E3 at 18849 |
 
-AirVLN 与 OpenFly 是分别训练的权重，动作语义也不同。历史选择点不是本仓库重新得出的结论。AirVLN stage1 YAML 保留原始计划，不包含外部人工/脚本提前停止操作。
+Each benchmark has its own weights and action mapping. These selection points come from the original runs. The AirVLN YAML retains the planned schedule. Early stopping was external.
 
-架构为当前帧 256→32 tokens、4×8 空间分组；历史最多 16 帧，每帧压缩为 1 token。历史 tokenizer 使用 8-head MHA。HRIS temporal MLP 为 16→32→1；γ 为初始化为零的无约束参数。完整实现以模型源码为准。
-
-本仓库不是整个工作目录备份；CMA/Qwen35 等非 LightVLN 分支可能仍有历史接口但其完整模型实现不在此版本范围内。
+The current frame uses 4 × 8 spatial groups to pool 256 tokens to 32. The history tokenizer uses eight attention heads and emits one token for each of up to 16 frames. HRIS uses a 16 → 32 → 1 temporal MLP and an unconstrained γ initialized to zero. Some legacy interfaces reference other model families whose implementations are outside the snapshot.

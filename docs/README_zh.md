@@ -34,10 +34,11 @@ LightVLN 根据指令和历史观测，将当前画面的 256 个视觉 token �
 
 `pre-fix-20261002` 保留后续修复前的实现，方便追溯对比。包含模型、数据加载器、训练与评估入口及 AirVLN / OpenFly 配置。`aerial_openvla` 是历史包名。权重、训练数据、轨迹、缓存、日志、视频及第三方源码需另行准备。
 
-- [训练与评估说明](TRAINING.md)
-- [第三方依赖](THIRD_PARTY.md)
-- [来源与阶段配置](PROVENANCE.md)
-- [修复前已知问题与复现边界](KNOWN_ISSUES.md)
+- [快照检查记录](VALIDATION_zh.md)
+- [训练与评估说明](TRAINING_zh.md)
+- [第三方依赖](THIRD_PARTY_zh.md)
+- [来源与阶段配置](PROVENANCE_zh.md)
+- [修复前已知问题与复现边界](KNOWN_ISSUES_zh.md)
 - [源码 SHA-256 清单](source_manifest.json)
 
 ## 安装与检查

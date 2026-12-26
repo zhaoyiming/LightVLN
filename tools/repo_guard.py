@@ -4,7 +4,7 @@ from pathlib import Path, PurePosixPath
 import re
 import subprocess
 
-ROOT_FILES = {'.gitignore', 'README.md', 'pyproject.toml'}
+ROOT_FILES = {'.gitignore', 'README.md', '.github/workflows/snapshot.yml', 'pyproject.toml'}
 SUFFIXES = {'src': {'.py'}, 'scripts': {'.py'}, 'tools': {'.py'}, 'configs': {'.yaml'}, 'docs': {'.md', '.json'}}
 PATTERNS = [rb'gh[pousr]_[A-Za-z0-9]{30,}', rb'github_pat_[A-Za-z0-9_]{30,}', rb'AKIA[0-9A-Z]{16}', rb'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----', rb'https?://[^\s/@:]+:[^\s/@]+@', rb'/(?:Users|home)/[A-Za-z0-9_.-]+/']
 
