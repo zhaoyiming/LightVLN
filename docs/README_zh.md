@@ -1,14 +1,34 @@
-# LightVLN
+<h1 align="center">LightVLN</h1>
 
-[English](../README.md) · **简体中文**
+<p align="center"><strong>面向空中视觉语言导航的紧凑记忆与历史引导局部聚合</strong></p>
 
-**面向空中视觉语言导航的紧凑记忆与历史引导局部聚合**
+<p align="center">
+  <a href="https://arxiv.org/abs/2610.05024"><img alt="Paper · arXiv" src="https://img.shields.io/badge/Paper-arXiv-ad3847?style=flat-square" height="22"></a>
+  <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/"><img alt="Project · Website" src="https://img.shields.io/badge/Project-Website-1f6596?style=flat-square" height="22"></a>
+  <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#full-video"><img alt="Video · Full demo" src="https://img.shields.io/badge/Video-Full%20demo-087e75?style=flat-square" height="22"></a>
+  <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#onboard"><img alt="Onboard · HIL" src="https://img.shields.io/badge/Onboard-HIL-674da3?style=flat-square" height="22"></a>
+</p>
 
-[论文](https://arxiv.org/abs/2610.05024)　·　[项目主页](https://lightvln-aerial-navigation.warmgame4.chatgpt.site/)　·　[完整视频](https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#full-video)　·　[导航演示](https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#demos)　·　[机载测试](https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#onboard)
+<p align="center"><a href="../README.md">English</a> · <strong>简体中文</strong> &nbsp; &nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#demos">导航演示</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#method">方法讲解</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#results">实验结果</a></p>
+
+<p align="center">
+  <a href="https://arxiv.org/html/2610.05024v1/overview.png"><img src="https://arxiv.org/html/2610.05024v1/overview.png" alt="LightVLN 论文图 1" width="100%"></a>
+</p>
+
+<p align="center"><em>图 1 · 轻量化设计、评测基准与机载硬件在环评估。</em></p>
+
+LightVLN 根据指令和历史观测，将当前画面的 256 个视觉 token 聚合为 32 个。每个历史帧只保留一个 token，最多保留 16 帧。
+
+## 导航演示
+
+<p align="center"><a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#full-video">完整视频</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#demos">飞行示例</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#onboard">机载评测</a></p>
+
+<details>
+<summary>方法视频预览</summary>
 
 <p align="center"><a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#method"><img src="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/assets/method-poster.png?v=first-frame" alt="点击查看导航方法演示" width="820"></a></p>
 
-LightVLN 根据指令和历史观测，将当前画面的 256 个视觉 token 聚合为 32 个。每个历史帧只保留一个 token，最多保留 16 帧。
+</details>
 
 ## 代码快照
 

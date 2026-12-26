@@ -1,14 +1,34 @@
-# LightVLN
+<h1 align="center">LightVLN</h1>
 
-**English** · [简体中文](docs/README_zh.md)
+<p align="center"><strong>Efficient Aerial Vision-and-Language Navigation with Compact Memory and History-Guided Local Aggregation</strong></p>
 
-**Efficient Aerial Vision-and-Language Navigation with Compact Memory and History-Guided Local Aggregation**
+<p align="center">
+  <a href="https://arxiv.org/abs/2610.05024"><img alt="Paper · arXiv" src="https://img.shields.io/badge/Paper-arXiv-ad3847?style=flat-square" height="22"></a>
+  <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/"><img alt="Project · Website" src="https://img.shields.io/badge/Project-Website-1f6596?style=flat-square" height="22"></a>
+  <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#full-video"><img alt="Video · Full demo" src="https://img.shields.io/badge/Video-Full%20demo-087e75?style=flat-square" height="22"></a>
+  <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#onboard"><img alt="Onboard · HIL" src="https://img.shields.io/badge/Onboard-HIL-674da3?style=flat-square" height="22"></a>
+</p>
 
-[Paper](https://arxiv.org/abs/2610.05024)　·　[Project](https://lightvln-aerial-navigation.warmgame4.chatgpt.site/)　·　[Full video](https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#full-video)　·　[Navigation demos](https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#demos)　·　[Onboard tests](https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#onboard)
+<p align="center"><strong>English</strong> · <a href="docs/README_zh.md">简体中文</a> &nbsp; &nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#demos">Navigation demos</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#method">Method</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#results">Results</a></p>
+
+<p align="center">
+  <a href="https://arxiv.org/html/2610.05024v1/overview.png"><img src="https://arxiv.org/html/2610.05024v1/overview.png" alt="Figure 1 from the LightVLN paper" width="100%"></a>
+</p>
+
+<p align="center"><em>Figure 1 · Lightweight components, benchmarks and hardware-in-the-loop evaluation.</em></p>
+
+LightVLN uses the instruction and observation history to pool 256 visual tokens into 32 for the current view. Each of the last 16 frames contributes one additional token.
+
+## Navigation demos
+
+<p align="center"><a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#full-video">Watch full video</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#demos">Flight examples</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#onboard">Onboard evaluation</a></p>
+
+<details>
+<summary>Method walkthrough</summary>
 
 <p align="center"><a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#method"><img src="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/assets/method-poster.png?v=first-frame" alt="Watch the LightVLN method walkthrough" width="820"></a></p>
 
-LightVLN uses the instruction and observation history to pool 256 visual tokens into 32 for the current view. Each of the last 16 frames contributes one additional token.
+</details>
 
 ## Code snapshot
 
