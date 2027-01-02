@@ -9,7 +9,7 @@
   <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#onboard"><img alt="Onboard · HIL" src="https://img.shields.io/badge/Onboard-HIL-674da3?style=flat-square" height="22"></a>
 </p>
 
-<p align="center"><a href="../README.md">English</a> · <strong>简体中文</strong> &nbsp; &nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#demos">导航演示</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#method">方法讲解</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#results">实验结果</a></p>
+<p align="center"><a href="../README.md">English</a> · <strong>简体中文</strong> &nbsp; &nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#demos">导航演示</a> &nbsp;·&nbsp; <a href="#校园穿梭">校园穿梭</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#method">方法讲解</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#results">实验结果</a></p>
 
 <p align="center">
   <a href="https://arxiv.org/html/2610.05024v1/overview.png"><img src="https://arxiv.org/html/2610.05024v1/overview.png" alt="LightVLN 论文图 1" width="100%"></a>
@@ -29,6 +29,16 @@ LightVLN 根据指令和历史观测，将当前画面的 256 个视觉 token �
 <p align="center"><a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#method"><img src="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/assets/method-poster.png?v=first-frame" alt="点击查看导航方法演示" width="820"></a></p>
 
 </details>
+
+## 校园穿梭
+
+这段 20 秒的视频在 UE 5.5.4 和 Cosys-AirSim 中沿六段预设航线拍摄，展示香港科技大学（广州）的校园仿真环境。
+
+<p align="center">
+  <a href="https://github.com/zhaoyiming/LightVLN/releases/download/campus-flythrough/hkustgz-campus-1080p.mp4"><img src="https://github.com/zhaoyiming/LightVLN/releases/download/campus-flythrough/hkustgz-campus.webp" alt="穿过庭院和玻璃连廊，沿河越桥，掠过田径场和宿舍区，最后升高俯瞰校园。" width="560"></a>
+</p>
+
+<p align="center">下载 MP4 &nbsp; <a href="https://github.com/zhaoyiming/LightVLN/releases/download/campus-flythrough/hkustgz-campus-1080p.mp4">1080p</a> &nbsp;·&nbsp; <a href="https://github.com/zhaoyiming/LightVLN/releases/download/campus-flythrough/hkustgz-campus-720p.mp4">720p</a></p>
 
 ## 代码快照
 

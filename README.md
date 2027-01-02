@@ -9,7 +9,7 @@
   <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#onboard"><img alt="Onboard · HIL" src="https://img.shields.io/badge/Onboard-HIL-674da3?style=flat-square" height="22"></a>
 </p>
 
-<p align="center"><strong>English</strong> · <a href="docs/README_zh.md">简体中文</a> &nbsp; &nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#demos">Navigation demos</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#method">Method</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#results">Results</a></p>
+<p align="center"><strong>English</strong> · <a href="docs/README_zh.md">简体中文</a> &nbsp; &nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#demos">Navigation demos</a> &nbsp;·&nbsp; <a href="#campus-flythrough">Campus flythrough</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#method">Method</a> &nbsp;·&nbsp; <a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#results">Results</a></p>
 
 <p align="center">
   <a href="https://arxiv.org/html/2610.05024v1/overview.png"><img src="https://arxiv.org/html/2610.05024v1/overview.png" alt="Figure 1 from the LightVLN paper" width="100%"></a>
@@ -29,6 +29,16 @@ LightVLN uses the instruction and observation history to pool 256 visual tokens 
 <p align="center"><a href="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/#method"><img src="https://lightvln-aerial-navigation.warmgame4.chatgpt.site/assets/method-poster.png?v=first-frame" alt="Watch the LightVLN method walkthrough" width="820"></a></p>
 
 </details>
+
+## Campus flythrough
+
+A 20-second tour of the simulated HKUST(GZ) campus along six scripted camera paths in Unreal Engine 5.5.4 and Cosys-AirSim.
+
+<p align="center">
+  <a href="https://github.com/zhaoyiming/LightVLN/releases/download/campus-flythrough/hkustgz-campus-1080p.mp4"><img src="https://github.com/zhaoyiming/LightVLN/releases/download/campus-flythrough/hkustgz-campus.webp" alt="Fly through the courtyard and under a glass skybridge, skim the river, cross the athletics field and fly between the residence halls." width="560"></a>
+</p>
+
+<p align="center">Download MP4 &nbsp; <a href="https://github.com/zhaoyiming/LightVLN/releases/download/campus-flythrough/hkustgz-campus-1080p.mp4">1080p</a> &nbsp;·&nbsp; <a href="https://github.com/zhaoyiming/LightVLN/releases/download/campus-flythrough/hkustgz-campus-720p.mp4">720p</a></p>
 
 ## Code snapshot
 
